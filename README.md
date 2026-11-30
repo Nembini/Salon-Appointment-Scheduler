@@ -1,2 +1,2 @@
 # Salon-Appointment-Scheduler
-Certification projetc from freeCodeCamp
+Certification project from freeCodeCamp
